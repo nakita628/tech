@@ -1,5 +1,7 @@
 actionlint
 nakita
+neverthrow
+nodejs
 oxfmt
 oxlint
 rspress

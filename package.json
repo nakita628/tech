@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "rspress dev",
+    "dev": "rspress dev --host 0.0.0.0",
     "build": "rspress build",
     "preview": "rspress preview",
     "fmt": "oxfmt",
