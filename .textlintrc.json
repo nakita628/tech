@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "preset-ja-technical-writing": true,
+    "terminology": {
+      "defaultTerms": false,
+      "terms": ["GitHub", "TypeScript", "JavaScript", ["Node\\.?js", "Node.js"]]
+    }
+  }
+}

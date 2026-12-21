@@ -1,0 +1,9 @@
+{
+  "config": {
+    "default": true,
+    // 行の長さと表の形は oxfmt が決める。
+    "MD013": false,
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["**/node_modules/**", "doc_build/**"],
+}

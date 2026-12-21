@@ -1,0 +1,33 @@
+{
+  "name": "tech",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "rspress dev",
+    "build": "rspress build",
+    "preview": "rspress preview",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "check": "bun run fmt:check && bun run lint",
+    "lint": "bun run lint:code && bun run lint:md && bun run lint:text && bun run lint:spell && bun run lint:actions",
+    "lint:code": "oxlint",
+    "lint:md": "markdownlint-cli2",
+    "lint:text": "textlint '**/*.md'",
+    "lint:spell": "cspell --no-progress .",
+    "lint:actions": "bun lint/actionlint.ts",
+    "fix": "bun run fmt && textlint --fix '**/*.md' && markdownlint-cli2 --fix"
+  },
+  "devDependencies": {
+    "@rspress/core": "^2.2.0",
+    "@types/bun": "^1.5.0",
+    "actionlint": "^2.0.6",
+    "cspell": "^10.7.0",
+    "markdownlint-cli2": "^0.25.0",
+    "oxfmt": "0.78.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "textlint": "^16.2.0",
+    "textlint-rule-preset-ja-technical-writing": "^12.1.0",
+    "textlint-rule-terminology": "^5.2.16"
+  }
+}

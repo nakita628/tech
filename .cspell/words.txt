@@ -1,0 +1,9 @@
+actionlint
+nakita
+oxfmt
+oxlint
+rspress
+Rspress
+takibi
+textlint
+tsgolint
