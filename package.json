@@ -18,6 +18,7 @@
     "fix": "bun run fmt && textlint --fix '**/*.md' && markdownlint-cli2 --fix"
   },
   "devDependencies": {
+    "@rsbuild/plugin-tailwindcss": "^2.0.5",
     "@rspress/core": "^2.2.0",
     "@types/bun": "^1.5.0",
     "actionlint": "^2.0.6",
@@ -26,6 +27,7 @@
     "oxfmt": "0.78.0",
     "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.1.2000",
+    "tailwindcss": "^4.3.5",
     "textlint": "^16.2.0",
     "textlint-rule-preset-ja-technical-writing": "^12.1.0",
     "textlint-rule-terminology": "^5.2.16"

@@ -1,3 +1,6 @@
+import { join } from 'node:path'
+
+import { pluginTailwindcss } from '@rsbuild/plugin-tailwindcss'
 import { defineConfig } from '@rspress/core'
 
 const categories = [
@@ -13,7 +16,12 @@ export default defineConfig({
   title: 'Tech',
   lang: 'ja',
   base: '/tech/',
+  globalStyles: join(import.meta.dirname, 'styles/index.css'),
+  builderConfig: {
+    plugins: [pluginTailwindcss()],
+  },
   themeConfig: {
+    darkMode: 'light',
     nav: [{ text: 'カテゴリ', items: categories }],
     sidebar: {
       '/': [{ text: 'カテゴリ', items: categories }],

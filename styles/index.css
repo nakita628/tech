@@ -1,0 +1,42 @@
+/* No preflight: the Rspress default theme provides its own base styles */
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Same colors as https://nakita628.github.io/blog/ */
+:root {
+  --rp-c-brand: #e36002;
+  --rp-c-brand-light: #ff861d;
+  --rp-c-brand-lighter: #ff9c24;
+  --rp-c-brand-dark: #e07700;
+  --rp-c-brand-darker: #d68e22;
+  --rp-c-brand-tint: rgba(227, 96, 2, 0.1);
+  --rp-c-link: var(--rp-c-brand);
+
+  --rp-c-text-code: #454545;
+  --rp-code-block-bg: #f6f8fa;
+}
+
+.dark {
+  --rp-c-bg: #1e1e20;
+  --rp-c-bg-soft: #252529;
+  --rp-c-bg-mute: #313136;
+  --rp-c-divider-light: rgba(82, 82, 89, 0.32);
+  --rp-c-text-1: rgba(255, 255, 245, 0.86);
+  --rp-c-text-code: var(--rp-c-text-1);
+  --rp-code-title-bg: var(--rp-c-bg-soft);
+  --rp-code-block-bg: #2a2a2a;
+}
+
+.dark .rp-doc-layout__sidebar {
+  --rp-c-bg: #161618;
+}
+
+.rp-doc :is(h1, h2, h3, h4, h5, h6) {
+  @apply font-bold;
+}
+
+.rp-doc a.rp-link:not(.rp-header-anchor, .rp-not-doc *, .rp-callout *) {
+  @apply underline underline-offset-2 hover:text-(--rp-c-brand-light);
+}
